@@ -1,0 +1,79 @@
+/* CSS sederhana untuk tugas Web Design */
+body{margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;background:#f7faf8;color:#263b34}
+header.site-header{background:#dceee6;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;text-align:center}
+.brand{flex:1}.brand h1{color:#246b58;margin:5px;font-size:28px}.brand p{margin:4px}
+.logo-mark{width:68px;height:68px;flex:0 0 68px;border:2px solid #286d5b;border-radius:50%;background:#f7faf8;color:#286d5b;display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;box-shadow:0 2px 6px #9bb9aa}
+.logo-mark span{font-size:29px;line-height:30px;font-weight:bold}.logo-mark small{font-size:8px;letter-spacing:1px;font-weight:bold}
+nav{background:#286d5b;padding:13px;text-align:center}nav a{color:white;text-decoration:none;margin:0 12px;font-weight:bold}nav a:hover{text-decoration:underline}
+.container{width:88%;max-width:1000px;margin:25px auto;background:white;padding:22px;border:1px solid #dce8e1}
+h2{color:#286d5b}h3{color:#3d6658}p{line-height:1.7}.gambar-utama{width:48%;max-width:440px;height:auto;display:block;margin:15px auto}.gambar-kecil{width:180px;height:auto;margin:8px;vertical-align:middle}
+.kotak{border:1px solid #cbded3;background:#f2f8f4;padding:15px;margin:12px 0}.tombol{display:inline-block;background:#286d5b;color:white;padding:10px 16px;text-decoration:none;border-radius:4px;margin:5px 4px 5px 0}.tombol:hover{background:#174b3e}
+table{width:100%;border-collapse:collapse;margin:12px 0}th,td{border:1px solid #b9cfc2;padding:9px;text-align:left}th{background:#e4f1e9}
+form{line-height:1.8}input[type=text],input[type=email],input[type=password],select,textarea{width:100%;max-width:520px;padding:9px;border:1px solid #b9cfc2;border-radius:3px;margin:4px 0 10px;font-family:Arial}textarea{height:100px}input[type=submit],input[type=reset],input[type=button]{background:#286d5b;color:white;border:0;padding:10px 17px;margin:8px 5px 0 0;cursor:pointer}
+footer{background:#dceee6;text-align:center;padding:16px;color:#36594b;margin-top:25px}.catatan{background:#fff8e9;border-left:4px solid #d6a04d;padding:12px;font-size:14px}
+@media(max-width:650px){nav a{display:inline-block;margin:5px 7px}.container{width:90%;padding:15px}.gambar-utama{width:95%}header.site-header{padding:12px 8px;gap:8px}.logo-mark{width:48px;height:48px;flex-basis:48px}.logo-mark span{font-size:22px;line-height:22px}.logo-mark small{font-size:6px}.brand h1{font-size:19px}.brand p{font-size:11px}}
+
+/* Tata letak konten website */
+.site-header{min-height:88px}
+.container{min-height:360px}
+.center{text-align:center}
+.eyebrow{font-size:12px;letter-spacing:2px;font-weight:bold;color:#5b8a78}
+.hero{display:flex;align-items:center;gap:30px;padding:10px 0 24px}
+.hero-copy{flex:1}.hero-copy h2{font-size:34px;line-height:1.2;margin:8px 0 14px}
+.hero-copy p{max-width:560px}.hero .gambar-utama{width:40%;max-width:390px;margin:0}
+.tombol-sekunder{background:#e8f2ed;color:#286d5b;border:1px solid #b9cfc2}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}
+.service-card,.service-detail,.contact-panel{background:#f5f9f6;border:1px solid #d5e4db;border-radius:8px;padding:18px}
+.service-card h3,.service-detail h3{margin-top:0}
+.service-card a,.highlight a{color:#286d5b;font-weight:bold}
+.highlight{background:#eaf4ee;border-radius:8px;padding:22px;margin:24px 0}
+.highlight h2,.highlight h3{margin-top:0}
+.service-list{display:grid;gap:15px;margin:20px 0}
+.service-detail ul{padding-left:22px;line-height:1.8}
+.article-section{border-bottom:1px solid #e1ebe5;padding:8px 0}
+.article-section h3{margin-bottom:4px}
+.lead{font-size:18px}
+.form-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;margin-top:20px}
+form{background:#f5f9f6;padding:20px;border:1px solid #d5e4db;border-radius:8px}
+form>label{display:block;font-weight:bold;margin-top:12px}
+form input[type=text],form input[type=email],form select,form textarea{box-sizing:border-box;width:100%;max-width:none;padding:11px;border:1px solid #b9cfc2;border-radius:5px;margin:6px 0 10px;font:inherit}
+.radio-line{display:flex;align-items:center;gap:8px;margin:8px 0}
+.radio-line label{margin-right:14px}
+.form-buttons{margin-top:10px}
+.form-buttons input{border-radius:5px}
+.form-result{color:#286d5b;font-weight:bold}
+.contact-panel{align-self:start}
+.contact-panel h3{margin-top:0}
+.contact-panel a{color:#286d5b}
+footer p{margin:6px}
+@media(max-width:700px){.hero{display:block}.hero .gambar-utama{width:95%;margin:18px auto}.hero-copy h2{font-size:27px}.cards{grid-template-columns:1fr}.form-layout{grid-template-columns:1fr}}
+
+/* Menu samping seperti tata letak website dengan sidebar */
+.page-layout{display:flex;align-items:stretch;gap:0;max-width:1200px;margin:24px auto;background:#fff;border:1px solid #dce8e1;min-height:520px}
+.sidebar{width:205px;flex:0 0 205px;box-sizing:border-box;background:#f1f7f3;border-right:2px solid #286d5b;padding:22px 18px}
+.sidebar h3{font-size:15px;color:#263b34;margin:4px 0 14px}
+.sidebar a{display:block;color:#286d5b;text-decoration:none;padding:10px 8px;margin:3px 0;border-radius:4px;border-bottom:1px solid #dce8e1}
+.sidebar a:hover{background:#dceee6;color:#174b3e;text-decoration:none}
+.sidebar hr{border:0;border-top:1px solid #c5d8cc;margin:16px 0}
+.page-layout>.container{flex:1;width:auto;max-width:none;min-width:0;margin:0;border:0;box-sizing:border-box}
+@media(max-width:700px){
+ .page-layout{display:block;margin:14px 10px}
+ .sidebar{width:auto;border-right:0;border-bottom:2px solid #286d5b;padding:12px 14px}
+ .sidebar h3{margin:4px 0 8px}
+ .sidebar a{display:inline-block;padding:8px;margin:2px 4px 2px 0}
+ .page-layout>.container{width:auto;padding:16px}
+}
+
+.location-section{margin:34px 0 10px;padding-top:18px;border-top:2px solid #dce8e1}
+.location-heading{margin:24px 0 12px;color:#286d5b}
+.location-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.location-card{border:1px solid #d5e4db;border-radius:8px;background:#fbfdfb;padding:15px;box-shadow:0 2px 7px rgba(38,59,52,.05)}
+.location-card h4{margin:0 0 7px;color:#286d5b;font-size:16px}
+.location-card p{font-size:14px;margin:0 0 12px}
+.map-link{display:inline-block;color:#246b58;font-weight:bold;font-size:14px;text-decoration:none;border:1px solid #b9cfc2;border-radius:5px;padding:8px 10px}
+.map-link:hover{background:#eaf4ee;text-decoration:underline}
+@media(max-width:700px){.location-grid{grid-template-columns:1fr}}
+
+/* Menjaga tulisan tombol tetap terlihat di dalam kotak highlight */
+.highlight a.tombol{color:#ffffff}
+.highlight a.tombol:hover{color:#ffffff;background:#174b3e}

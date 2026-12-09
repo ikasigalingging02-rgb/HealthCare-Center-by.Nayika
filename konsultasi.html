@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konsultasi | HealthCare Center</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<header class="site-header">
+    <div class="logo-mark" aria-label="Logo HealthCare Center"><span>✚</span><small>CARE</small></div>
+    <div class="brand">
+        <h1>HealthCare Center</h1>
+        <p>Teman untuk hidup lebih sehat</p>
+    </div>
+    <div class="logo-mark" aria-label="Logo kesehatan"><span>♡</span><small>HEALTH</small></div>
+</header>
+<div class="page-layout">
+<aside class="sidebar">
+    <h3>MENU UTAMA</h3>
+    <a href="index.html">Beranda</a>
+    <a href="layanan.html">Layanan</a>
+    <a href="artikel.html">Artikel</a>
+    <a href="konsultasi.html">Konsultasi</a>
+    <hr>
+    <h3>INFORMASI</h3>
+    <a href="kontak.html">Hubungi Kami</a>
+</aside>
+<main class="container">
+<p class="eyebrow">KAMI SIAP MENDENGARKAN</p>
+<h2>Kirim pertanyaan kepada kami</h2>
+<p>Gunakan formulir berikut untuk menyampaikan pertanyaan, saran, atau topik kesehatan yang ingin kamu ketahui lebih lanjut.</p>
+<div class="form-layout">
+<form id="formKonsultasi" method="post" action="#">
+    <label for="nama">Nama lengkap</label>
+    <input type="text" id="nama" name="nama" maxlength="60" placeholder="Masukkan nama lengkap" required>
+    <label for="email">Alamat email</label>
+    <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+    <label for="topik">Topik pertanyaan</label>
+    <select id="topik" name="topik" required>
+        <option value="">Pilih topik</option>
+        <option value="Pola makan">Pola makan dan nutrisi</option>
+        <option value="Aktivitas fisik">Aktivitas fisik</option>
+        <option value="Kesehatan keluarga">Kesehatan keluarga</option>
+        <option value="Informasi umum">Informasi kesehatan umum</option>
+        <option value="Saran">Saran untuk website</option>
+    </select>
+    <label>Bagaimana kami dapat membantu?</label>
+    <div class="radio-line"><input type="radio" id="pertanyaan" name="jenis" value="Pertanyaan" checked><label for="pertanyaan">Pertanyaan</label>
+    <input type="radio" id="saran" name="jenis" value="Saran"><label for="saran">Saran</label></div>
+    <label for="pesan">Pesan</label>
+    <textarea id="pesan" name="pesan" rows="6" placeholder="Tuliskan pesanmu di sini..." required></textarea>
+    <div class="form-buttons"><input type="submit" value="Kirim Pesan"><input type="reset" value="Kosongkan"></div>
+    <p id="hasil" class="form-result" aria-live="polite"></p>
+</form>
+<aside class="contact-panel">
+    <h3>Informasi Kontak</h3>
+    <p>Untuk pertanyaan dan informasi mengenai website, kamu juga dapat menghubungi pengelola melalui email atau Instagram.</p>
+    <p><b>Erika Sigalingging</b><br><a href="mailto:Ika@gmail.com">Ika@gmail.com</a></p>
+    <p><b>Yusliana</b><br><a href="mailto:Yusliana@gmail.com">Yusliana@gmail.com</a></p>
+    <p><b>Instagram</b><br><a href="https://www.instagram.com/healtyCareByNayIkaa/" target="_blank" rel="noopener">@healtyCareByNayIkaa</a></p>
+</aside>
+</div>
+
+</main></div>
+<script>
+document.getElementById('formKonsultasi').addEventListener('submit', function(event) {
+    event.preventDefault();
+    var nama = document.getElementById('nama').value;
+    document.getElementById('hasil').textContent = 'Terima kasih, ' + nama + '. Pesan berhasil dicatat pada halaman demo ini.';
+    this.reset();
+});
+</script>
+<footer>
+    <b>HealthCare Center</b>
+    <p>Informasi kesehatan untuk mendukung kebiasaan hidup yang lebih baik.</p>
+    <small>© 2026 HealthCare Center. Informasi pada website ini bersifat edukatif.</small>
+</footer>
+</body>
+</html>

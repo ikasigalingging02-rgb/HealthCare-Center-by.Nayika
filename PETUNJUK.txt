@@ -1,0 +1,22 @@
+HEALTHCARE CENTER
+
+Cara membuka website:
+1. Ekstrak file ZIP ke komputer.
+2. Buka folder healthcare_center_tugas_webdesign.
+3. Klik dua kali file index.html.
+4. Gunakan menu Beranda, Layanan, Artikel, dan Konsultasi untuk berpindah halaman.
+
+Isi website:
+- Beranda: pengenalan HealthCare Center dan ringkasan informasi.
+- Layanan: informasi pemeriksaan, pola makan, edukasi keluarga, dan kesehatan umum.
+- Artikel: tips menjaga kesehatan sehari-hari.
+- Konsultasi: formulir pesan serta kontak Erika Sigalingging dan Yusliana.
+
+Catatan:
+- Formulir merupakan simulasi di browser dan belum terhubung ke database/server.
+- Halaman frame-index.html merupakan halaman terpisah untuk demonstrasi materi frame.
+- Website ini merupakan proyek pembelajaran dan bukan fasilitas pelayanan medis.
+
+Tata letak terbaru: menu navigasi utama berada di sisi kiri halaman (sidebar), berdampingan dengan isi halaman. Pada layar kecil, menu akan menyesuaikan ukuran layar.
+
+Bagian lokasi: buka menu Layanan lalu gulir ke bagian Temukan Fasilitas Kesehatan. Tersedia tautan Google Maps untuk rumah sakit, puskesmas, dan apotek di Kota Palopo.
